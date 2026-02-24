@@ -1,0 +1,37 @@
+/* You can add global styles to this file, and also import other style files */
+@import '@angular/material';
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap');
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+nav ul {
+  list-style-type: none;
+  margin: 10;
+  padding: 10;
+  display: flex;
+  gap: 35px;
+  background-color: #3f51b5;
+  padding: 10px;
+  right: 0;
+}
+nav ul li a {
+  color: white;
+  font-weight: 500;
+}
+nav ul li a:hover {
+  text-decoration: underline;
+}
+button {
+  cursor: pointer;
+}
+login-section {
+  margin-left: auto; /* This pushes the element to the right, using all available space as margin */
+}
+
+

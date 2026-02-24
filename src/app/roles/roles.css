@@ -1,0 +1,46 @@
+table {
+  width: 100%; /* Makes the table span the full width of its container */
+  border-collapse: collapse; /* Collapses borders into a single, clean line */
+  margin: 25px 0; /* Adds spacing above and below the table */
+  font-family: sans-serif;
+  min-width: 400px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.15); /* Subtle shadow for depth */
+}
+
+/* Style the table header cells */
+thead th {
+  background-color: #497de6; /* Header background color */
+  color: #ffffff; /* Header text color */
+  text-align: left; /* Align text to the left */
+  font-weight: bold;
+}
+
+/* Style all table cells (header and data) */
+th,
+td {
+  padding: 12px 15px; /* Add space inside the cells */
+  border: 1px solid #dddddd; /* Light border for all cells */
+}
+
+/* Add zebra-striping to the table body rows */
+tbody tr:nth-child(even) {
+  background-color: #f3f3f3; /* Light gray background for even rows */
+}
+
+/* Add a hover effect to the table rows */
+tbody tr:hover {
+  background-color: #f1f1f1;
+}
+
+/* Add a border to the bottom of the last row in the body */
+tbody tr:last-of-type {
+  border-bottom: 2px solid #436acd;
+}
+
+/* Style the caption */
+caption {
+  padding: 10px;
+  font-size: 1.2em;
+  font-weight: bold;
+  caption-side: top; /* Places caption at the top of the table */
+}

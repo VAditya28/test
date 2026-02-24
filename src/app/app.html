@@ -1,0 +1,10 @@
+<app-header (returnmessage)="messagefromchild($event)"></app-header>
+
+
+<router-outlet > </router-outlet>
+
+
+<ng-template #captureparent>
+    <p>Template reference variable: {{captureparent}}</p>
+    </ng-template>
+<app-footer></app-footer>

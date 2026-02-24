@@ -1,0 +1,55 @@
+<p>Welcome to products section!</p>
+
+
+
+<input #captureparent type="text" placeholder="Enter message to send to child component">
+
+<div  class="demo-button-container">
+  <button matButton="elevated" (click)="ngOnInit()" class="demo-button">
+    Display products 
+  </button>
+  
+  <button matButton="elevated" (click)="ngOnInit()" class="demo-button">
+    Add product
+  </button>
+  <button matButton="elevated" (click)="ngOnInit()" class="demo-button">
+    Update product
+  </button>
+   <button matButton="elevated" (click)="ngOnInit()" class="demo-button">
+    Remove product
+  </button>
+  <button matButton="elevated" routerLink="Home" > Back</button>
+  
+</div>
+
+<table  class="demo-full-width" >
+     <thead>
+          <tr>
+               <th>Id</th>
+               <th>Title</th>
+               <th>Price</th>
+              
+               <th>Category</th>
+               
+          </tr>
+          <tr  *ngFor="let product of products" >
+               <td>{{product.id}}</td>
+               <td>{{product.title}}</td>
+               <td>{{product.price}}</td>
+              
+               <td>{{product.category}}</td>
+
+     </thead>
+     <mat-paginator [length]="10"
+              [pageSize]="5"
+              [pageSizeOptions]="[5, 10, 25, 100]"
+              aria-label="Select page"> hi fro paginator
+</mat-paginator>
+</table>
+
+
+
+
+  
+
+  

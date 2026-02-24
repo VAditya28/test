@@ -1,0 +1,25 @@
+.wrapper {
+  display: flex;
+  flex-direction: column; /* Stack children vertically */
+  min-height: 100vh; /* Ensure the wrapper takes at least the full viewport height */
+}
+
+main {
+  flex: 1; /* Allow the main content to grow and fill available space */
+}
+
+footer {
+  /* Add styling for your footer (background, padding, etc.) */
+  background-color: #402ac2;
+  color: white;
+  padding: 20px;
+     position: fixed;
+  bottom: 0;
+  left: 0; /* Ensures it spans the full width */
+  width: 100%;
+  
+
+  text-align: center;
+  
+
+}

@@ -1,0 +1,24 @@
+.example-card {
+  max-width: 400px;
+  width: 100%; 
+}
+
+.example-header-image {
+  background-image: url('https://material.angular.dev/assets/img/examples/shiba1.jpg');
+  background-size: cover;
+}
+
+
+.card-container {
+  display: grid; /* Enables grid layout */
+  /* Creates columns that automatically fill the available space, with a minimum width of 250px */
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); 
+  gap: 20px; /* Adds uniform space between grid items */
+  padding: 20px;
+}
+
+.card-title {
+  font-size: 1.2em;
+  font-weight: bold;
+  margin-bottom: 10px;
+}

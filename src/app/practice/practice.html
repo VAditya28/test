@@ -1,0 +1,36 @@
+<h1>Angular practice page!</h1>
+
+
+<p>String interpolation: {{Data}}</p>
+<br>
+<p> example for event binding</p>
+
+<button (click)="Inc()">Increment</button>
+
+<div *ngIf="Counter%2===0" class="colorblue" >{{Counter}}</div>
+<div *ngIf="Counter%2!==0" class="colorred" >{{Counter}}</div>
+
+<button (click)="dec()">Decrement</button>
+<br>
+<p>example for two way data binding</p>
+
+<input type="text" [(ngModel)]="Text" placeholder="enter text here"/>
+<p>{{Text}}</p>
+
+<br>
+
+<p> example for pipes</p>
+<p>{{Text | uppercase}} : uppercase pipe</p>
+<p>{{Text | lowercase}} : lowercase pipe   </p>
+<p>{{date|date:'mm/yyyy'}}: date pipe</p>
+<p>{{Counter|currency:'USD'}}</p>
+
+<p> example of custom pipe</p>
+<input type="text" [(ngModel)]="name" placeholder="enter name here"/>
+<input type="text" [(ngModel)]="gender" placeholder="enter gender here"/>
+<input type="text" [(ngModel)]="dob" placeholder="enter dob here"/> 
+<p>{{name|custompipe:gender:dob }}</p>
+
+<br>
+<p> example for obeservale  </p>
+<button (click)="obsereexampple()">Get Data</button>
